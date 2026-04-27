@@ -11,7 +11,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Unity Technologies/Adventure - Sample Game/Scenes/SecurityRoom.unity
     guid: fa8464330437a6c439e767c377bbee1d
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/MainScene.unity
     guid: ca4a1801d725f5c41a194da9775a6502
   - enabled: 1
